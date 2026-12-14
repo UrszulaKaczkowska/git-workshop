@@ -5,3 +5,6 @@ To jest mój pierwszy projekt Git!
 
 
 ## Opis projektu
+
+## Autor
+Twoje Imię
